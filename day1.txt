@@ -1,0 +1,20 @@
+What is cys ?
+cys protects digital systems , data from unauthorised system and secure the data and private keys data from malicious attack using security tools like CIA.can
+
+Operating System
+An Operating system is a system software that manages all the resources of the computing device. It serves as an interface between software applications and the computer's hardware components.
+
+
+ A kernel is the core part of an operating system. It acts as a bridge between software applications and the hardware of a computer. The kernel manages system resources, such as the CPU, memory, and devices, ensuring everything works together smoothly and efficiently.
+
+
+ Network Topology
+The Network Topology is the layout arrangement of the different devices in a network. Some types of network topologies are,
+
+Bus Topology: In bus topology all devices are connected to a single central cable called a bus.
+Star Topology: In star topology all devices are connected to a central node called hub or switch.
+Ring Topology: In ring topology devices are connected in a circular loop with each device connected to two others. Data travels in one direction (or sometimes both) passing through each device until it reaches its destination.
+Mesh Topology: In mesh topology every device is connected to every other device in the network.
+Tree Topology: Tree topology is the combination of star and bus topology. Tree topology is good for organizing large networks and allows for easy expansion.
+Hybrid Topology: Hybrid topology is the combination of two or more different topologies (like star and mesh).
+Point-to-point topology: It is a network setup where two devices are directly connected with a single dedicated link for communication.
