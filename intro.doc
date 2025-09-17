@@ -1,0 +1,57 @@
+Day 1: Introduction to Cyber Security
+On day 1, get introduced to cybersecurity, its importance in today’s digital world, and the career opportunities available in this growing field.
+
+Understand what cybersecurity is and why it’s essential
+Learn about the role, skills, and salary in the field of Cybersecurity
+Explore the latest trends shaping the cybersecurity landscape
+Discover various career paths in cybersecurity
+
+Day 2: Cyber Security Basics
+Learn about the foundational concepts of cybersecurity, including key types, basic terminology, and attacker profiles, while starting your hands-on lab journey.
+
+Explore different types and applications of cybersecurity
+Learn what a hacker is and the different hacker types (white hat, black hat, etc.)
+Learn who threat actors are and their motivations
+Begin your first cybersecurity lab environment setup
+
+Day 3: Cyber Attacks
+Learn how cyber attacks happen, the difference threats and attacks, and essential concepts like phishing and the attack chain.
+
+Understand what a cyber attack is and how it can impact organizations
+Learn the difference between a threat and an actual attack
+Discover how phishing works with real-world examples
+Explore the Cyber Attack Chain and its different stagesl
+
+Day 4: Security Principles
+Master essential security principles like the CIA Triad and least privilege, and understand how they contribute to effective cybersecurity defense.
+
+Learn about the CIA Triad: Confidentiality, Integrity, and Availability
+Understand the difference between authentication and authorization
+Explore the principle of least privilege and how it limits damage
+Understand defense in depth and layered security strategies
+Perform a least privilege simulation on a Windows VM for hands-on practice
+
+Day 5: Basic Access Controls
+Understand how access control mechanisms secure systems and data, and learn about the different models used in organizations.
+
+Discover Discretionary Access Control (DAC) and its flexibility
+Learn about Mandatory Access Control (MAC) and its strict enforcement
+Explore Role-Based Access Control (RBAC) for scalable user permissions
+Summarize and compare the different types of access control
+
+Day 6: Setting Up Your Cybersecurity Lab
+Understand how access control mechanisms secure systems and data, and learn about the different models used in organizations.
+
+Get introduced to Kali Linux and its key features
+Set up a Kali Linux Virtual Machine (VM) for penetration testing
+Configure network adapters for isolated and safe lab networking
+Install Windows 10 on VirtualBox for cross-platform testing
+
+Day 7: Network Security Fundamentals
+Learn how to protect networks from unauthorized access and threats.
+
+Understand what network security is and why it matters.
+Learn about network segmentation and its benefits.
+Discover how to implement wireless network segmentation.
+Explore Network Access Control (NAC) to manage device access.
+Understand how Intrusion Prevention Systems (IPS) block threats.
