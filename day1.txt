@@ -18,3 +18,12 @@ Mesh Topology: In mesh topology every device is connected to every other device 
 Tree Topology: Tree topology is the combination of star and bus topology. Tree topology is good for organizing large networks and allows for easy expansion.
 Hybrid Topology: Hybrid topology is the combination of two or more different topologies (like star and mesh).
 Point-to-point topology: It is a network setup where two devices are directly connected with a single dedicated link for communication.
+
+
+
+ransmission Control Protocol/Internet Protocol (TCP/IP):TCP/IP is the foundational protocol suite of the internet, enabling reliable communication. TCP Ensures data is delivered reliably and in order and IP routes data packets to their destination based on IP addresses.
+Hypertext Transfer Protocol (HTTP) and HTTPS: HTTP and HTTPS protocols used for transmitting web pages. In HTTP communication is unsecured and in HTTPS secured communication using SSL/TLS encryption.
+Simple Mail Transfer Protocol (SMTP): SMTP protocol used to send email. SMTP protocol works with other protocols like POP3 and IMAP for email retrieval.
+File Transfer Protocol (FTP): FTP protocol used for transferring files between computers. Includes commands for uploading, downloading, and managing files on a remote server.
+Dynamic Host Configuration Protocol (DHCP): DHCPprotocolautomatically assigns IP addresses to devices on a network. Reduces manual configuration and IP address conflicts.
+Domain Name System (DNS): DNSTranslates human-friendly domain names into IP addresses. Ensures seamless navigation on the internet.
